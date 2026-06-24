@@ -1,0 +1,16 @@
+spring.application.name=FightShop
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/fight_shop
+spring.datasource.username=postgres
+spring.datasource.password=postgres
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+spring.jpa.hibernate.ddl-auto=create-drop
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+
+spring.jpa.defer-datasource-initialization=true
+spring.sql.init.mode=always
+
+stripe.secret-key=sk_test_YOUR_SECRET_KEY
+stripe.webhook-secret=whsec_YOUR_WEBHOOK_SECRET

@@ -1,0 +1,31 @@
+application-local.properties
+
+# Java / Spring Boot (Maven)
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+*.log
+npm-debug.log*
+
+# Eclipse / STS
+.settings/
+.classpath
+.project
+.factorypath
+bin/
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
